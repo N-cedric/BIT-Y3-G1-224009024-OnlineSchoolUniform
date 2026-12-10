@@ -12,7 +12,8 @@ Thumbs.db
 # Runtime logs
 *.log
 
-# Local demo recordings (upload to the LMS or present live)
+# Keep the curated demo; ignore other local recordings.
 *.mp4
+!/demo-video.mp4
 *.mov
 *.mkv

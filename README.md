@@ -130,4 +130,4 @@ These checks do not replace running the full test plan through the XAMPP website
 - Name the GitHub repository `BIT-Y3-G1-<REGNO>-OnlineSchoolUniform`, replacing `<REGNO>` with your registration number.
 - Add `bemmy2005` as a repository collaborator in GitHub settings.
 - Run all test cases and submit the pass/fail evidence with the repository URL and a short project summary on the LMS.
-- Provide a 2–3 minute demo video through the LMS or present a live demo. Keep large recordings out of Git; the local screen recording is excluded by `.gitignore` and is longer than the required demo length.
+- The 2–3 minute demo is included as [demo-video.mp4](./demo-video.mp4); submit it through the LMS or present it live.
