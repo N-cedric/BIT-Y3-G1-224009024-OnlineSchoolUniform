@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parent Dashboard</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Uniform Store</span></a>
+    <nav>
+      <a class="active" href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a href="uniforms.html"><img src="../../assets/images/icons/shirt.svg" alt="">Uniforms</a>
+      <a href="cart.html"><img src="../../assets/images/icons/cart.svg" alt="">Cart</a>
+      <a href="my-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">My Orders</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main parent-dashboard">
+    <header class="parent-welcome">
+      <div>
+        <p class="parent-eyebrow">Your family store</p>
+        <h1>School uniforms, made easier.</h1>
+        <p>Browse the catalogue, check your orders, and get ready for the school term.</p>
+      </div>
+      <a class="button button-primary" href="uniforms.html">Browse uniforms</a>
+    </header>
+    <section class="parent-stat-grid" aria-label="Your store overview">
+      <article class="parent-stat-card">
+        <span class="parent-stat-icon"><img src="../../assets/images/icons/shirt.svg" alt=""></span>
+        <div><span>Available uniforms</span><strong id="product-count">-</strong></div>
+        <small>Items in the catalogue</small>
+      </article>
+      <article class="parent-stat-card parent-stat-orders">
+        <span class="parent-stat-icon"><img src="../../assets/images/icons/orders.svg" alt=""></span>
+        <div><span>My orders</span><strong id="order-count">-</strong></div>
+        <small>Orders placed by you</small>
+      </article>
+      <article class="parent-stat-card parent-stat-pending">
+        <span class="parent-stat-icon"><img src="../../assets/images/icons/box.svg" alt=""></span>
+        <div><span>Orders in progress</span><strong id="active-order-count">-</strong></div>
+        <small>Pending or being prepared</small>
+      </article>
+    </section>
+    <div class="parent-dashboard-grid">
+      <section class="parent-panel parent-recent-panel" aria-labelledby="recent-orders-title">
+        <div class="parent-panel-heading">
+          <div><h2 id="recent-orders-title">Recent orders</h2><p>Your latest order activity</p></div>
+          <a href="my-orders.html">View all</a>
+        </div>
+        <div id="dashboard-recent-orders" class="dashboard-recent-orders"></div>
+      </section>
+      <aside class="parent-next-step">
+        <span class="parent-next-step-icon"><img src="../../assets/images/icons/shirt.svg" alt=""></span>
+        <p class="parent-eyebrow">Need a uniform?</p>
+        <h2>Find the right size for school.</h2>
+        <p>Browse available styles and sizes, then place your order in a few steps.</p>
+        <a class="button button-primary" href="uniforms.html">Explore uniforms</a>
+      </aside>
+    </div>
+  </main>
+  <script src="../../assets/js/orders.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Admin Panel</span></a>
+    <nav>
+      <a class="active" href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a href="manage-products.html"><img src="../../assets/images/icons/shirt.svg" alt="">Products</a>
+      <a href="manage-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">Orders</a>
+      <a href="manage-parents.html"><img src="../../assets/images/icons/users.svg" alt="">Parents</a>
+      <a href="inventory.html"><img src="../../assets/images/icons/box.svg" alt="">Inventory</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main admin-dashboard">
+    <header class="dashboard-heading">
+      <div>
+        <p class="dashboard-eyebrow">Store overview</p>
+        <h1>Welcome back, Admin</h1>
+        <p>Keep your school uniform store organized from one place.</p>
+      </div>
+      <div class="dashboard-heading-status">
+        <span class="dashboard-status-dot" aria-hidden="true"></span>
+        <div><strong>Admin workspace</strong><span>Everything is in one place</span></div>
+      </div>
+    </header>
+
+    <section class="dashboard-hero" aria-labelledby="dashboard-hero-title">
+      <div class="dashboard-hero-copy">
+        <p class="dashboard-hero-label">ONLINE SCHOOL UNIFORM</p>
+        <h2 id="dashboard-hero-title">A smoother way to run your school store.</h2>
+        <p>Update your catalogue, keep an eye on orders, and make sure families can find the uniforms they need.</p>
+        <a class="button button-secondary" href="manage-products.html">Manage products <span aria-hidden="true">&gt;</span></a>
+      </div>
+      <div class="dashboard-hero-art" aria-hidden="true">
+        <div class="dashboard-uniform-card">
+          <span class="dashboard-uniform-icon"><img src="../../assets/images/icons/shirt.svg" alt=""></span>
+          <span class="dashboard-uniform-caption">School uniform</span>
+          <strong>Ready for the new term</strong>
+          <span class="dashboard-uniform-lines"></span>
+        </div>
+        <span class="dashboard-hero-orbit dashboard-hero-orbit-one"></span>
+        <span class="dashboard-hero-orbit dashboard-hero-orbit-two"></span>
+        <span class="dashboard-hero-spark dashboard-hero-spark-one">+</span>
+        <span class="dashboard-hero-spark dashboard-hero-spark-two">+</span>
+      </div>
+    </section>
+
+    <section class="dashboard-stat-grid" aria-label="Store totals">
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-top"><span>Products</span><span class="dashboard-stat-icon"><img src="../../assets/images/icons/shirt.svg" alt=""></span></div>
+        <strong id="product-count">-</strong>
+        <p>Uniforms in your catalogue</p>
+      </article>
+      <article class="dashboard-stat-card dashboard-stat-orders">
+        <div class="dashboard-stat-top"><span>Orders</span><span class="dashboard-stat-icon"><img src="../../assets/images/icons/orders.svg" alt=""></span></div>
+        <strong id="order-count">-</strong>
+        <p>Orders placed by families</p>
+      </article>
+      <article class="dashboard-stat-card dashboard-stat-parents">
+        <div class="dashboard-stat-top"><span>Parents</span><span class="dashboard-stat-icon"><img src="../../assets/images/icons/users.svg" alt=""></span></div>
+        <strong id="parent-count">-</strong>
+        <p>Registered family accounts</p>
+      </article>
+    </section>
+
+    <section class="dashboard-quick-section" aria-labelledby="dashboard-quick-title">
+      <div class="dashboard-section-heading">
+        <div>
+          <p class="dashboard-eyebrow">Quick access</p>
+          <h2 id="dashboard-quick-title">What would you like to do?</h2>
+        </div>
+        <p>Jump straight to a store task.</p>
+      </div>
+      <div class="dashboard-quick-grid">
+        <a class="dashboard-quick-card" href="manage-products.html">
+          <span class="dashboard-quick-icon"><img src="../../assets/images/icons/shirt.svg" alt=""></span>
+          <span class="dashboard-quick-copy"><strong>Manage products</strong><small>Add uniforms or update the catalogue</small></span>
+          <span class="dashboard-quick-arrow" aria-hidden="true">&gt;</span>
+        </a>
+        <a class="dashboard-quick-card" href="manage-orders.html">
+          <span class="dashboard-quick-icon dashboard-quick-icon-orders"><img src="../../assets/images/icons/orders.svg" alt=""></span>
+          <span class="dashboard-quick-copy"><strong>Review orders</strong><small>Check and update order progress</small></span>
+          <span class="dashboard-quick-arrow" aria-hidden="true">&gt;</span>
+        </a>
+        <a class="dashboard-quick-card" href="inventory.html">
+          <span class="dashboard-quick-icon dashboard-quick-icon-inventory"><img src="../../assets/images/icons/box.svg" alt=""></span>
+          <span class="dashboard-quick-copy"><strong>Check inventory</strong><small>Keep track of available stock</small></span>
+          <span class="dashboard-quick-arrow" aria-hidden="true">&gt;</span>
+        </a>
+        <a class="dashboard-quick-card" href="manage-parents.html">
+          <span class="dashboard-quick-icon dashboard-quick-icon-parents"><img src="../../assets/images/icons/users.svg" alt=""></span>
+          <span class="dashboard-quick-copy"><strong>View parents</strong><small>Find registered family accounts</small></span>
+          <span class="dashboard-quick-arrow" aria-hidden="true">&gt;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <script src="../../assets/js/admin.js?v=4"></script>
+</body>
+</html>

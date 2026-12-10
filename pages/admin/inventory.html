@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Inventory</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard inventory-page">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Admin Panel</span></a>
+    <nav>
+      <a href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a href="manage-products.html"><img src="../../assets/images/icons/shirt.svg" alt="">Products</a>
+      <a href="manage-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">Orders</a>
+      <a href="manage-parents.html"><img src="../../assets/images/icons/users.svg" alt="">Parents</a>
+      <a class="active" href="inventory.html"><img src="../../assets/images/icons/box.svg" alt="">Inventory</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <div class="topbar"><h1>Inventory</h1></div>
+    <section class="inventory-intro">
+      <div>
+        <p class="eyebrow">Stock overview</p>
+        <h2>Keep every uniform in stock</h2>
+        <p>Review product quantities and quickly spot items that need restocking.</p>
+      </div>
+      <a class="button button-primary" href="manage-products.html">Manage products</a>
+    </section>
+    <section class="inventory-summary" aria-label="Inventory summary">
+      <article class="inventory-stat">
+        <span>Products</span>
+        <strong id="inventory-product-count">-</strong>
+        <small>Uniform types</small>
+      </article>
+      <article class="inventory-stat">
+        <span>Total units</span>
+        <strong id="inventory-unit-count">-</strong>
+        <small>Pieces currently in stock</small>
+      </article>
+      <article class="inventory-stat inventory-stat-alert">
+        <span>Low or out of stock</span>
+        <strong id="inventory-low-count">-</strong>
+        <small>Products with 5 or fewer units</small>
+      </article>
+    </section>
+    <div class="inventory-list-heading">
+      <div><h2>Stock by product</h2><p>Current quantity and price for each uniform.</p></div>
+    </div>
+    <div id="inventory-table" class="table-wrap inventory-table"></div>
+  </main>
+  <script src="../../assets/js/admin.js?v=7"></script>
+</body>
+</html>

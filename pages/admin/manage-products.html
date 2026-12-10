@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manage Products</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Admin Panel</span></a>
+    <nav>
+      <a href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a class="active" href="manage-products.html"><img src="../../assets/images/icons/shirt.svg" alt="">Products</a>
+      <a href="manage-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">Orders</a>
+      <a href="manage-parents.html"><img src="../../assets/images/icons/users.svg" alt="">Parents</a>
+      <a href="inventory.html"><img src="../../assets/images/icons/box.svg" alt="">Inventory</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <div class="topbar"><h1>Manage Products</h1></div>
+    <form id="product-form" class="form-panel product-form" enctype="multipart/form-data">
+      <input name="product_id" type="hidden">
+      <label>Name<input name="name" placeholder="e.g. White School Shirt" required></label>
+      <label>Size<input name="size" list="product-size-options" placeholder="Choose or type a size" required></label>
+      <datalist id="product-size-options">
+        <option value="XS"></option>
+        <option value="S"></option>
+        <option value="M"></option>
+        <option value="L"></option>
+        <option value="XL"></option>
+        <option value="XXL"></option>
+        <option value="Standard"></option>
+      </datalist>
+      <label>Price (RWF)<input name="price" type="number" min="0.01" step="0.01" placeholder="e.g. 250" required></label>
+      <label>Stock<input name="stock" type="number" min="0" placeholder="e.g. 25" required></label>
+      <label class="form-field-wide">Product image (optional; JPG, PNG, or WebP, max 5 MB)<input id="product-image" name="image" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <div class="form-field-wide" id="product-image-preview" hidden></div>
+      <div class="form-actions">
+        <button id="product-submit" class="button button-primary" type="submit">Add Product</button>
+        <button id="product-cancel-edit" class="button" type="button" hidden>Cancel edit</button>
+      </div>
+    </form>
+    <div id="product-admin-table" class="table-wrap"></div>
+  </main>
+  <script src="../../assets/js/admin.js?v=8"></script>
+</body>
+</html>

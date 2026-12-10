@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manage Orders</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard orders-page">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Admin Panel</span></a>
+    <nav>
+      <a href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a href="manage-products.html"><img src="../../assets/images/icons/shirt.svg" alt="">Products</a>
+      <a class="active" href="manage-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">Orders</a>
+      <a href="manage-parents.html"><img src="../../assets/images/icons/users.svg" alt="">Parents</a>
+      <a href="inventory.html"><img src="../../assets/images/icons/box.svg" alt="">Inventory</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <div class="topbar"><h1>Manage Orders</h1></div>
+    <section class="orders-intro">
+      <div>
+        <p class="eyebrow">Order center</p>
+        <h2>Track and manage orders</h2>
+        <p>Review purchases and keep order statuses up to date.</p>
+      </div>
+      <a class="button button-primary" href="inventory.html">View inventory</a>
+    </section>
+    <section class="orders-summary" aria-label="Order summary">
+      <article class="order-stat"><span>Total orders</span><strong id="orders-total">-</strong></article>
+      <article class="order-stat order-stat-pending"><span>Pending</span><strong id="orders-pending">-</strong></article>
+      <article class="order-stat order-stat-processing"><span>Processing</span><strong id="orders-processing">-</strong></article>
+      <article class="order-stat order-stat-completed"><span>Completed</span><strong id="orders-completed">-</strong></article>
+    </section>
+    <section class="orders-directory" aria-label="Order list">
+      <div class="orders-directory-heading">
+        <div>
+          <h2>Recent orders</h2>
+          <p id="orders-results-count">Loading orders...</p>
+        </div>
+        <div class="orders-filters">
+          <label>
+            <span>Search orders</span>
+            <input id="order-search" type="search" placeholder="Order, parent, or uniform">
+          </label>
+          <label>
+            <span>Filter status</span>
+            <select id="order-status-filter">
+              <option value="">All statuses</option>
+              <option>Pending</option>
+              <option>Processing</option>
+              <option>Completed</option>
+              <option>Cancelled</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="admin-order-table" class="table-wrap order-table"></div>
+    </section>
+  </main>
+  <script src="../../assets/js/admin.js?v=9"></script>
+</body>
+</html>

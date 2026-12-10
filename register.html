@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register - Uniform Store</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/login.css?v=3">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.png" alt="Online School Uniform">
+    </a>
+    <h1>Create parent account</h1>
+    <form id="register-form">
+      <label>Full name
+        <input type="text" name="full_name" required>
+      </label>
+      <label>Username
+        <input type="text" name="username" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Phone
+        <input type="tel" name="phone" required>
+      </label>
+      <label>Password
+        <input type="password" name="password" minlength="6" required>
+      </label>
+      <p id="auth-message" class="form-message"></p>
+      <button class="button button-primary full-width" type="submit">Register</button>
+    </form>
+    <p class="auth-switch">Already registered? <a href="login.html">Login</a></p>
+  </main>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

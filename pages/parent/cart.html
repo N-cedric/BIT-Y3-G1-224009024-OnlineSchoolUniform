@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cart</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Uniform Store</span></a>
+    <nav>
+      <a href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a href="uniforms.html"><img src="../../assets/images/icons/shirt.svg" alt="">Uniforms</a>
+      <a class="active" href="cart.html"><img src="../../assets/images/icons/cart.svg" alt="">Cart</a>
+      <a href="my-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">My Orders</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main parent-cart-page">
+    <header class="parent-page-heading">
+      <div>
+        <p class="parent-eyebrow">Your order journey</p>
+        <h1>Cart</h1>
+        <p>Orders are placed directly from the uniform catalogue.</p>
+      </div>
+      <a class="parent-heading-link" href="my-orders.html">View my orders</a>
+    </header>
+    <section class="cart-empty parent-cart-empty">
+      <div class="cart-empty-icon"><img src="../../assets/images/icons/cart.svg" alt=""></div>
+      <p class="eyebrow">Ready when you are</p>
+      <h2>Nothing in your cart just yet</h2>
+      <p class="cart-empty-copy">This store places orders directly from the catalogue. Choose a uniform, select a size and quantity, and your order will appear in My Orders.</p>
+      <div class="cart-empty-actions">
+        <a class="button button-primary" href="uniforms.html">Browse uniforms</a>
+        <a class="cart-secondary-link" href="my-orders.html">Check order status</a>
+      </div>
+    </section>
+    <section class="cart-steps parent-cart-steps" aria-label="How ordering works">
+      <article><span>01</span><div><h3>Choose a uniform</h3><p>Browse available school clothing.</p></div></article>
+      <article><span>02</span><div><h3>Select quantity</h3><p>Check the size and available stock.</p></div></article>
+      <article><span>03</span><div><h3>Place your order</h3><p>Track progress from My Orders.</p></div></article>
+    </section>
+  </main>
+</body>
+</html>

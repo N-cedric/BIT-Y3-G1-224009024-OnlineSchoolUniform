@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uniforms</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Uniform Store</span></a>
+    <nav>
+      <a href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a class="active" href="uniforms.html"><img src="../../assets/images/icons/shirt.svg" alt="">Uniforms</a>
+      <a href="cart.html"><img src="../../assets/images/icons/cart.svg" alt="">Cart</a>
+      <a href="my-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">My Orders</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main parent-catalogue-page">
+    <header class="parent-page-heading">
+      <div>
+        <p class="parent-eyebrow">The school store</p>
+        <h1>Uniform catalogue</h1>
+        <p>Find the items you need, check sizes and stock, and place an order when you are ready.</p>
+      </div>
+      <a class="parent-heading-link" href="my-orders.html">Track my orders</a>
+    </header>
+    <label for="uniform-live-search">Live uniform search</label>
+    <input id="uniform-live-search" type="search" placeholder="Search by name or size">
+    <div id="uniform-live-results" aria-live="polite"></div>
+    <div id="uniform-grid" class="parent-product-grid"></div>
+  </main>
+  <script src="../../assets/js/products.js?v=6"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+<rect width="1200" height="400" fill="url(#g)"/>
+<g transform="translate(560 40) scale(1.6)"><g opacity=".95">
+<path d="M60 30 L85 20 Q100 42 115 20 L140 30 L180 62 L160 92 L140 80 V180 H60 V80 L40 92 L20 62 Z" fill="#ffffff"/><path d="M85 20 L100 48 L115 20" fill="#1e3a8a"/></g></g>
+<g transform="translate(790 60) scale(1.5)"><path d="M58 22 H142 L152 184 H108 L100 82 L92 184 H48 Z" fill="#0f1f4d"/><rect x="58" y="22" width="84" height="14" fill="#f5b301"/></g>
+<g transform="translate(980 60) scale(1.4)"><path d="M62 28 Q100 52 138 28 L186 70 L172 160 L146 154 L140 90 V178 H60 V90 L54 154 L28 160 L14 70 Z" fill="#f5b301"/></g>
+<text x="60" y="170" font-family="Arial" font-size="52" font-weight="bold" fill="#ffffff">School Uniforms,</text>
+<text x="60" y="235" font-family="Arial" font-size="52" font-weight="bold" fill="#f5b301">Ordered Online</text>
+<text x="60" y="285" font-family="Arial" font-size="22" fill="#ffffff">Choose size, order, and collect at school.</text></svg>

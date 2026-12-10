@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manage Parents</title>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../../assets/css/dashboard.css?v=15">
+</head>
+<body class="dashboard parents-page">
+  <aside class="sidebar">
+    <a class="brand" href="../../index.html"><img src="../../assets/images/logo-icon.png" alt="Online School Uniform"><span>Admin Panel</span></a>
+    <nav>
+      <a href="dashboard.html"><img src="../../assets/images/icons/home.svg" alt="">Dashboard</a>
+      <a href="manage-products.html"><img src="../../assets/images/icons/shirt.svg" alt="">Products</a>
+      <a href="manage-orders.html"><img src="../../assets/images/icons/orders.svg" alt="">Orders</a>
+      <a class="active" href="manage-parents.html"><img src="../../assets/images/icons/users.svg" alt="">Parents</a>
+      <a href="inventory.html"><img src="../../assets/images/icons/box.svg" alt="">Inventory</a>
+      <a href="../../backend/auth/logout.php"><img src="../../assets/images/icons/logout.svg" alt="">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <div class="topbar"><h1>Registered Parents</h1></div>
+    <section class="parents-intro">
+      <div>
+        <p class="eyebrow">Community directory</p>
+        <h2>Parent accounts</h2>
+        <p>Find parent contact details and keep track of registered families.</p>
+      </div>
+      <div class="parents-count-card">
+        <span>Total parents</span>
+        <strong id="parents-total">-</strong>
+      </div>
+    </section>
+    <section class="parents-directory" aria-label="Parent directory">
+      <div class="parents-directory-heading">
+        <div>
+          <h2>Parent directory</h2>
+          <p id="parents-results-count">Loading parents...</p>
+        </div>
+        <label class="parent-search">
+          <span>Search parents</span>
+          <input id="parent-search" type="search" placeholder="Name, email, or phone">
+        </label>
+      </div>
+      <div id="parent-table" class="table-wrap parent-table"></div>
+    </section>
+  </main>
+  <script src="../../assets/js/admin.js?v=7"></script>
+</body>
+</html>
